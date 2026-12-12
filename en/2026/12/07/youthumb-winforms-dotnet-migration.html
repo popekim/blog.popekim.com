@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NHD74QDQ');</script>
+    <!-- End Google Tag Manager -->
+
+
+    <link href="http://gmpg.org/xfn/11" rel="profile">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
+
+    <title>Moving WinForms to Modern .NET: I Just Copied the Files, and It Worked | PPMC</title>
+    
+    
+    
+    <link rel="stylesheet" href="/en/assets/lib/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/en/assets/css/site.css?1797035536065753201" />
+    <link rel="stylesheet" href="/en/assets/css/prism-pocu.min.css" />
+
+    <link rel="shortcut icon" href="/en/assets/favicon.ico" />
+
+    <link rel="canonical" href="https://blog.popekim.com/en/2026/12/07/youthumb-winforms-dotnet-migration.html" />
+
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/en/feed.xml" title="PPMC | All" />
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/en/feed/dev.xml" title="PPMC | Dev" />
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/en/feed/music.xml" title="PPMC | Music" />
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/en/feed/personal.xml" title="PPMC | Personal" />
+
+    <link rel="alternate" href="https://blog.popekim.com/en/2026/12/07/youthumb-winforms-dotnet-migration.html" hreflang="en" />
+    <link rel="alternate" href="https://blog.popekim.com/ko/2026/12/07/youthumb-winforms-dotnet-migration.html" hreflang="ko" />
+
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" integrity="sha384-rOA1PnstxnOBLzCLMcre8ybwbTmemjzdNlILg8O7z1lUkLXozs4DHonlDtnE7fpc" crossorigin="anonymous"></script>
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1575918182992085" crossorigin="anonymous"></script>
+    
+</head>
+
+<body>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NHD74QDQ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    
+<nav class="navbar navbar-expand-lg fixed-top navbar-light shadow-sm px-3 px-sm-0 py-lg-3 bg-white">
+    <div class="container">
+        <a class="navbar-brand" href="/en/">
+            <img class="mt-2 mb-2" src="/en/assets/img/navbar_logo.png" />
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+<ul class="navbar-nav ml-auto mr-lg-3">
+    <li class="nav-item">
+        <a class="nav-link font-weight-bold" href="/en/about.html">about</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link font-weight-bold" href="/en/archives/">archives</a>
+    </li>
+    
+    
+        
+        
+        <li class="nav-item">
+            <a class="nav-link font-weight-bold" href="/en/categories/dev">cat:dev</a>
+        </li>
+    
+        
+        
+        <li class="nav-item">
+            <a class="nav-link font-weight-bold" href="/en/categories/music">cat:music</a>
+        </li>
+    
+        
+        
+        <li class="nav-item">
+            <a class="nav-link font-weight-bold" href="/en/categories/personal">cat:personal</a>
+        </li>
+    
+</ul>
+
+        </div>
+    </div>
+</nav>
+
+    <div class="container doc">
+        <div class="pt-4 pb-4">
+    <div class="row no-gutters">
+        <div class="col-lg-10 offset-lg-1">
+            <article class="shadow--md px-md-5 py-md-5 border--md rounded">
+                <header>
+                    <h1 class="card-title text-center mb-4 font-weight-bold">Moving WinForms to Modern .NET: I Just Copied the Files, and It Worked</h1>
+                    <div class="h6 text-muted text-center mb-4 mb-md-5"><img width="70" src="/en/assets/img/authors/pope.gif" class="rounded-circle mx-auto d-block mb-3" />
+                        <span
+                            class="h6 border border-dark border-left-0 border-top-0 border-bottom-0 pr-2 pr-lg-3 align-middle">
+                            Pope Kim</span>
+                        
+
+                        <span class="h6 text-muted align-middle pl-1 pl-lg-2">
+                            <i class="far fa-calendar-alt mr-2 opacity-75"></i>
+                            Dec 7, 2026
+                        </span><ul class="list-inline list-unstyled mt-2">
+                            <li class="list-inline-item align-middle opacity-75"><small><i
+                                        class="fas fa-tags"></i></small></li>
+                        
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/en/tags/dev/">dev</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/en/tags/dotnet/">dotnet</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/en/tags/winforms/">winforms</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/en/tags/migration/">migration</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/en/tags/open-source/">open source</a></small>
+                            </li></ul></div>
+                </header>
+                <section class="pt-4 pb-4 pb-md-5 border border-top-0 border-right-0 border-left-0">
+                    
+                    
+                    <p>A while ago, I made a small tool called <a href="https://github.com/popekim/YouThumb">YouThumb</a> and put it on GitHub as open source. It adds a title to a YouTube thumbnail and saves it as an image. Nothing elaborate—just a WinForms program I built for my own use.</p>
+
+<p>But it was an old .NET Framework project. Recently, I tried moving it to modern .NET, the line that grew out of .NET Core.</p>
+
+<p>At first, I looked into various migration approaches. Change the project file, check compatibility, use a tool… As I read, it started to look like quite a bit of work to move my one little program.</p>
+
+<p>So I just created a new WinForms project and copied the existing files into it.</p>
+
+<p><strong>Then I ran it, and it worked.</strong></p>
+
+<!--more-->
+
+<h2 id="was-that-really-all-it-took">Was that really all it took?</h2>
+
+<p>I'd spent quite a while looking into how to convert the existing project, but what I actually did was copy files into a new one. I moved the code and the form-related files over, ran it, and it worked.</p>
+
+<p>After all the complexity I'd encountered while searching, having it end so simply felt almost anticlimactic. Maybe I should have tried this first.</p>
+
+<p>Of course, the screen didn't look exactly the same. In the designer, things like the default sizes and layout felt as though they'd reverted to defaults. I adjusted those by hand.</p>
+
+<p>I didn't trace exactly which settings had changed. For reference, WinForms <a href="https://learn.microsoft.com/en-us/dotnet/core/compatibility/fx-core#default-control-font-changed-to-segoe-ui-9-pt">changed its default font between .NET Framework and .NET Core 3.0, which can also change the sizes of forms and controls</a>. So a change in screen dimensions doesn't necessarily mean all the settings were lost.</p>
+
+<p>In any case, adjusting the visible sizes and layout was enough for me. I didn't have to rewrite the program or rebuild its UI in another framework.</p>
+
+<h2 id="using-only-standard-controls-paid-off">Using only standard controls paid off</h2>
+
+<p>I think a major reason this was so easy was that I hadn't used any external UI libraries. YouThumb uses only standard WinForms controls.</p>
+
+<p>If I'd used third-party controls, I would have needed to check whether the library supported modern .NET and whether it worked properly in the designer. If I were tied to an old version, I might even have needed to upgrade the library or replace the controls.</p>
+
+<p>My program had none of those dependencies. I'd built what I needed with standard controls and .NET libraries, and that code worked well in the new environment too.</p>
+
+<p>Of course, this doesn't mean every program using standard controls can be migrated just by copying files. The APIs you use and your project settings may leave you with more work. For my little tool, though, this was enough.</p>
+
+<p>It's moments like this that make me appreciate having kept a small program simple.</p>
+
+<h2 id="you-want-to-push-this-aside">You want to push this aside?</h2>
+
+<p>When I think about it, this part is even more interesting.</p>
+
+<p>When WPF came out, the message I felt Microsoft was sending was to use WPF going forward and leave WinForms for running existing programs.</p>
+
+<p>But I didn't think WinForms was a technology that could just be pushed aside like that. For things like internal company tools, where getting a working GUI built quickly matters, nothing had been faster than WinForms in my experience. Drag some controls onto a form, attach code to their events, and you had the tool you needed. Why would that demand disappear?</p>
+
+<p>So my reaction back then was closer to, "You want to push aside something this useful? Are you out of your mind?" Haha.</p>
+
+<p>To me, even its maintenance looked like little more than keeping up appearances. Support hadn't ended, but it didn't exactly feel like something we were being encouraged to build a future on.</p>
+
+<p>Of course, there were improvements. .NET Framework 4.7, for example, <a href="https://devblogs.microsoft.com/dotnet/announcing-the-net-framework-4-7/">improved high-DPI support</a>. But an update like that doesn't necessarily change a developer's impression of the overall direction.</p>
+
+<p>And WinForms took an awfully long time to arrive in .NET Core. It wasn't as though we could move our existing Windows desktop programs over from the beginning. As someone using it, it was easy to think, "Does it really have to take this long to include it?"</p>
+
+<p>Eventually, WinForms made it into .NET Core 3.0. The <a href="https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/">September 2019 release announcement</a> lists support for it alongside WPF. But the WinForms designer was still in preview then, and Microsoft went as far as advising against migrating applications that depended on the designer just yet.</p>
+
+<p>Running on the new runtime and being comfortable to work with in the designer were two different things.</p>
+
+<p>Designer support continued to improve after that, and now I was able to move my little WinForms tool simply by copying its files into a new project.</p>
+
+<p>A technology with such a clear purpose doesn't disappear easily, after all. Its strength in building internal tools quickly hasn't changed, and now I can use it this way on modern .NET too. I still have plenty of reasons to keep using WinForms.</p>
+
+<h2 id="sometimes-copy-and-paste-is-still-the-right-answer">Sometimes copy and paste is still the right answer</h2>
+
+<p>There are probably good reasons migration documentation gets complicated. Every old program has different dependencies and settings, and some really are difficult to migrate.</p>
+
+<p>But my program didn't have to encounter every one of those cases. What I needed to do was create a new project, copy the files, and try running it. Then adjust a few sizes by hand.</p>
+
+<p>The work I actually did was much shorter than the explanations I'd read while looking for a way to do it.</p>
+
+<p><strong>Sometimes copy and paste is still the right answer.</strong></p>
+
+
+                    </section>
+                
+                <footer class="pt-4 pt-md-5">
+                    <h2 class="h4">Related Posts</h2>
+                    <ul class="list-unstyled">
+                        
+                        <li><a href="/en/2026/10/20/dotnet-maui-nuget-update-build-failure.html">What to Do When a .NET MAUI Update Breaks Your Build on Windows + Visual Studio</a></li>
+                        
+                        <li><a href="/en/2026/10/19/azure-devops-agent-missing-capabilities.html">Azure DevOps Agent Capabilities Disappearing? Windows Compression Might Be the Culprit</a></li>
+                        
+                        <li><a href="/en/2026/11/23/azure-devops-wiki-helper.html">Where Was I in the Wiki? I Built Azure DevOps Wiki Helper</a></li>
+                        
+                    </ul>
+                </footer>
+                
+                <footer>
+                    
+<script src="https://giscus.app/client.js"
+    data-repo="popekim/blog.popekim.com-comments-en"
+    data-repo-id="R_kgDOONEmWA"
+    data-category="Comments"
+    data-category-id="DIC_kwDOONEmWM4CoXIN"
+    data-mapping="pathname"
+    data-strict="1"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="top"
+    data-theme="light"
+    data-lang="en"
+    crossorigin="anonymous"
+    async>
+</script>
+                </footer>
+            </article>
+        </div>
+    </div>
+</div>
+    </div>
+    
+    <footer class="site-footer position-absolute border-top">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-5 pl-sm-0 pl-lg-6">
+                <div>
+                    <span class="ml-1">Copyright © 2008 - 2026. Pope Kim</span>
+                </div>
+            </div>
+            <div class="col col-md-5 m-0 p-sm-0 text-md-right">
+                <a class="mr-sm-3 mr-0 text-secondary text-nowrap font-weight-bold" href="/ko">한국어</a>
+                <span class="h5 opacity-75"><a href="/en/feed.xml" class="badge badge-dark"><i class="fas fa-rss"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://www.youtube.com/channel/UCTkPfbt3vgJUwJUMWsBe0yw" class="badge badge-dark" target="_blank"><i class="fab fa-youtube"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://x.com/blindrenderer" class="badge badge-dark" target="_blank"><i class="fab fa-twitter"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://www.linkedin.com/in/popekim/" class="badge badge-dark" target="_blank"><i class="fab fa-linkedin-in"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://www.github.com/popekim/" class="badge badge-dark" target="_blank"><i class="fab fa-github"></i></a></span>
+            </div>
+        </div>
+    </div>
+</footer>
+    
+<script src="/en/assets/lib/jquery/jquery-3.7.1.slim.min.js"></script>
+<script src="/en/assets/lib/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/en/assets/lib/prism/js/prism.min.js"></script>
+<script src="/en/assets/lib/prism/js/prism-asm6502.min.js"></script>
+<script src="/en/assets/lib/prism/js/prism-c.min.js"></script>
+<script src="/en/assets/lib/prism/js/prism-cpp.min.js"></script>
+<script src="/en/assets/lib/prism/js/prism-csharp.min.js"></script>
+<script src="/en/assets/lib/prism/js/prism-java.min.js"></script>
+<script src="/en/assets/js/prism/prism-masm.min.js"></script>
+<script src="/en/assets/js/saveLangToCookie.js" type="text/javascript"></script>
+
+</body>
+
+</html>
