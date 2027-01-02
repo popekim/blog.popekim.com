@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+
+<head>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NHD74QDQ');</script>
+    <!-- End Google Tag Manager -->
+
+
+    <link href="http://gmpg.org/xfn/11" rel="profile">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
+
+    <title>AI 시대, 게임 개발은 다시 과거로 돌아갈까? | 포프머신</title>
+    
+    
+    
+    <link rel="stylesheet" href="/ko/assets/lib/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/ko/assets/css/site.css?1798849887910747380" />
+    <link rel="stylesheet" href="/ko/assets/css/prism-pocu.min.css" />
+
+    <link rel="shortcut icon" href="/ko/assets/favicon.ico" />
+
+    <link rel="canonical" href="https://blog.popekim.com/ko/2027/01/01/game-development-in-the-age-of-ai.html" />
+
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/ko/feed.xml" title="포프머신 | 모든글" />
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/ko/feed/dev.xml" title="포프머신 | 개발" />
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/ko/feed/music.xml" title="포프머신 | 음악" />
+<link type="application/atom+xml" rel="alternate" href="https://blog.popekim.com/ko/feed/personal.xml" title="포프머신 | 개인" />
+
+    <link rel="alternate" href="https://blog.popekim.com/ko/2027/01/01/game-development-in-the-age-of-ai.html" hreflang="ko" />
+    <link rel="alternate" href="https://blog.popekim.com/en/2027/01/01/game-development-in-the-age-of-ai.html" hreflang="en" />
+
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" integrity="sha384-rOA1PnstxnOBLzCLMcre8ybwbTmemjzdNlILg8O7z1lUkLXozs4DHonlDtnE7fpc" crossorigin="anonymous"></script>
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1575918182992085" crossorigin="anonymous"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&subset=korean&display=block" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NHD74QDQ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    
+<nav class="navbar navbar-expand-lg fixed-top navbar-light shadow-sm px-3 px-sm-0 py-lg-3 bg-white">
+    <div class="container">
+        <a class="navbar-brand" href="/ko/">
+            <img class="mt-2 mb-2" src="/ko/assets/img/navbar_logo.png" />
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+<ul class="navbar-nav ml-auto mr-lg-3">
+    <li class="nav-item">
+        <a class="nav-link font-weight-bold" href="/ko/about.html">소개</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link font-weight-bold " href="/ko/books.html">저서목록</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link font-weight-bold" href="/ko/archives/">모든글</a>
+    </li>
+    
+    
+        
+        
+        
+        <li class="nav-item">
+            <a class="nav-link font-weight-bold" href="/ko/categories/dev">cat:개발</a>
+        </li>
+    
+        
+        
+        
+        <li class="nav-item">
+            <a class="nav-link font-weight-bold" href="/ko/categories/music">cat:음악</a>
+        </li>
+    
+        
+        
+        
+        <li class="nav-item">
+            <a class="nav-link font-weight-bold" href="/ko/categories/personal">cat:개인</a>
+        </li>
+    
+</ul>
+
+        </div>
+    </div>
+</nav>
+
+    <div class="container doc">
+        <div class="pt-4 pb-4">
+    <div class="row no-gutters">
+        <div class="col-lg-10 offset-lg-1">
+            <article class="shadow--md px-md-5 py-md-5 border--md rounded">
+                <header>
+                    <h1 class="card-title text-center mb-4 font-weight-bold">AI 시대, 게임 개발은 다시 과거로 돌아갈까?</h1>
+                    <div class="h6 text-muted text-center mb-4 mb-md-5"><img width="70" src="/ko/assets/img/authors/pope.gif" class="rounded-circle mx-auto d-block mb-3" />
+                        <span
+                            class="h6 border border-dark border-left-0 border-top-0 border-bottom-0 pr-2 pr-lg-3 align-middle">
+                            김포프</span>
+                        
+
+                        <span class="h6 text-muted align-middle pl-1 pl-lg-2">
+                            <i class="far fa-calendar-alt mr-2 opacity-75"></i>
+                            2027-01-01
+                        </span><ul class="list-inline list-unstyled mt-2">
+                            <li class="list-inline-item align-middle opacity-75"><small><i
+                                        class="fas fa-tags"></i></small></li>
+                        
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/ko/tags/dev/">개발</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/ko/tags/game-dev/">게임개발</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/ko/tags/ai/">인공지능</a></small>
+                            </li>
+                            
+                             
+                            
+                            <li class="list-inline-item align-middle">
+                                <small><a class="tag-link" href="/ko/tags/game-engine/">game engine</a></small>
+                            </li></ul></div>
+                </header>
+                <section class="pt-4 pb-4 pb-md-5 border border-top-0 border-right-0 border-left-0">
+                    
+                    
+                    <p>테크니컬 아티스트인 지인이 얼마 전 블렌더(Blender)와 AI로 3D 모델을 하나 만들었단다. 사람이 일주일쯤 걸려서 만들던 모델인데 AI 사용료가 50달러 정도 들었다고 한다.</p>
+
+<p>일주일에 하나씩 52주면 2,600달러. 이걸 모델러 연봉하고 비교하려다 말았다. -_-</p>
+
+<!--more-->
+
+<p>품질도 봐야 하고 검수하고 수정하는 사람의 인건비도 따져야 한다. 2,600달러는 저 작업을 52번 할 경우 AI 회사에 내는 돈이다.</p>
+
+<p>근데 렌더링 프로그래머 출신이라 그런지 난 이게 더 궁금했다.</p>
+
+<p><strong>AI 덕에 구현 비용이 충분히 내려가면 다시 자체 게임 엔진을 만드는 게 더 싸지 않을까?</strong></p>
+
+<h2 id="게임에-맞춰-엔진을-만들다가">게임에 맞춰 엔진을 만들다가…</h2>
+
+<p>1990년대부터 2000년대 초반까지만 해도 게임에 맞춰 엔진을 만들거나 기존 엔진을 왕창 뜯어고치는 일이 흔했다. 물론 그때도 엔진을 사다 썼고 한번 만든 건 다음 게임에도 열심히 우려먹었다.</p>
+
+<p>하드웨어에 제약이 많다 보니 게임의 제약도 요긴하게 써먹었다. 가령 카메라 위치와 방향이 몇 가지로 정해져 있다면? 각 위치에서 뭐가 보이는지 맵 제작 툴에서 미리 계산해 두면 된다. 이러면 렌더링 알고리듬과 메모리에 올려둘 자료구조까지 달라진다.</p>
+
+<p>그 뒤 그래픽스 기술이 복잡해지고 지원할 플랫폼도 늘었다. 물리, 애니메이션, 네트워크, 에셋 제작 툴까지 매번 직접 짜려면 돈이 얼마나 들겠는가? 2000년대 중반부터 2010년대를 거치며 언리얼이나 유니티 같은 범용 엔진을 쓰는 게 경제적으로 참 합리적인 선택이 됐다. 인디 게임 개발의 진입 장벽도 많이 낮아졌고.</p>
+
+<p>근데 엔진을 고르는 순간 오브젝트 모델부터 에셋 제작 파이프라인까지 이미 결정돼 있는 게 꽤 많다. 나는 렌더링 프로그래머로 일하면서 우리 게임에 딱 맞는 해결책을 연구하고 직접 짜보는 게 참 재미있었다. 갈수록 엔진에 게임을 맞추는 일이 많아지니 흥미가 좀 떨어졌다. 내가 게임 업계를 떠난 여러 이유 중 하나다.</p>
+
+<h2 id="ai가-코드-다-짰다며-근데-뭘-기다려">AI가 코드 다 짰다며? 근데 뭘 기다려?</h2>
+
+<p>AI 덕에 코드 작성과 디버깅 비용이 줄어드는 건 범용 엔진을 쓰는 쪽도 마찬가지다. 내가 관심 있게 보는 건 <strong>코드를 고친 뒤 결과를 확인하는 데 걸리는 시간</strong>이다.</p>
+
+<p>가령 AI가 코드를 고치는 데 10초, 빌드하고 테스트하는 데 1분이 걸린다고 하자. AI가 10배 빨라져 봤자 70초 걸리던 게 61초 걸린다. 반면 AI는 그냥 놔두고 빌드와 테스트 시간을 1초로 줄이면 11초면 된다.</p>
+
+<p>코드 몇 줄 고칠 때마다 모듈 수십 개를 다시 빌드하고 에디터까지 껐다 켜야 한다면 저 1분을 줄이기가 꽤 힘들 수 있다. 에이전트를 여러 개 돌리면 이번엔 CPU와 메모리가 모자랄 수도 있고.</p>
+
+<p>내가 머티리얼 노드 두 개를 연결할 땐 마우스로 핀 하나를 질질 끌어다 다른 핀에 놓는 게 편하다. 근데 AI한테도 스크린샷을 보여주고 핀의 화면 좌표부터 알아내라고 해야 할까?</p>
+
+<p>나라면 노드 ID와 핀 이름을 넘겨주면 연결해 주는 API를 만들겠다. 연결 규칙은 로컬에서 스크립트로 검사하고 실패했을 때만 관련 노드와 에러 메시지를 AI한테 넘겨주고. 매번 그래프를 통째로 읽히는 데 드는 시간과 토큰도 돈이다.</p>
+
+<h2 id="그래서-직접-짜면-얼마나-아끼는데">그래서 직접 짜면 얼마나 아끼는데?</h2>
+
+<p>창과 입력 처리는 SDL, 물리는 Jolt Physics, 소리는 miniaudio에 맡기고 나머지는 우리 게임에 필요한 것만 짰다고 하자. 게임 로직만 고쳤다면 렌더러를 빌드하거나 에디터를 띄울 필요 없이 명령줄에서 바로 테스트를 돌릴 수 있게 말이다.</p>
+
+<p>덕분에 범용 엔진을 쓸 때보다 한 번 고치고 검증하는 데 30초씩 덜 걸린다면 12,000번에 100시간이다. 그럼 자체 엔진 개발에 80시간을 더 썼어도 20시간 이득인가?</p>
+
+<p>밤에 에이전트가 혼자 돌면서 아낀 100시간을 내 인건비로 계산하면 또 모델러 연봉 계산할 때랑 똑같은 짓을 하는 거다. -_-</p>
+
+<p>실제로 내가 덜 일한 시간, 빌드 머신 사용료, 출시 일정에 미친 영향을 따져봐야 한다. 범용 엔진의 라이선스와 업그레이드 비용을 따질 거면 자체 엔진의 장기 유지보수 비용도 따져야 하고.</p>
+
+<p>물론 <a href="https://godotengine.org/license/">Godot</a>처럼 로열티가 없는 엔진도 있다. 언리얼은 이미 <a href="https://dev.epicgames.com/documentation/unreal-engine/horde-unreal-build-accelerator-and-remote-compilation-tutorial-for-unreal-engine">분산 빌드</a>를 지원하고 실험 단계이긴 하지만 <a href="https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor">MCP로 에디터를 제어</a>할 수도 있다.</p>
+
+<p>여러 콘솔을 지원하는 AAA 게임이라면 검증된 렌더러와 협업 툴만 해도 값어치가 상당하다. 기존 엔진에 테스트 툴 하나만 붙여도 저 30초를 아낄 수 있다면 나라도 그 툴만 짜겠다.</p>
+
+<p>그래도 <strong>필요한 기능이 뚜렷한 중소 규모 게임이라면 자체 엔진을 만들어 쓰는 게 더 싼 경우가 늘어날 거라고 본다.</strong> AI 덕에 처음 짤 때 드는 비용이 내려가는 데다 우리 게임의 특성을 이용해 개발 내내 반복할 작업까지 줄일 수 있으니 말이다.</p>
+
+<p>예전엔 게이머의 컴퓨터에서 매 프레임 뭘 안 해도 될지 궁리했다. 이제는 개발자의 컴퓨터에서 코드를 고칠 때마다 뭘 안 해도 될지까지 궁리하게 생겼다.</p>
+
+<p>아, 이거 다시 게임 개발이 재미있어질지도 모르겠다.</p>
+
+
+                    
+                    
+                    
+                    
+                    <section class="pt-5 pb-3 text-center welcome-to-pocu">
+                        <a href="https://pocu.academy/ko/Courses/COMP3500" class="d-inline-block border text-decoration-none text-left rounded to-pocu" id="a011">
+                            <div class="d-flex flex-row align-content-center">
+                                <div class="d-none d-md-block border border-top-0 border-bottom-0 border-left-0">
+                                    <img src="https://blog.pocu.academy/ko/assets/img/logos/COMP3500.png" alt="img" />
+                                </div>
+                                <div class="d-flex flex-column justify-content-center px-4 py-3">
+                                    <h2 class="headlines font-weight-bold">
+                                        코테 문제 암기를 넘어 | 실무 자료구조와 알고리듬 | 알고리즘의 동작 원리
+                                    </h2>
+                                    <p class="description m-0">문제마다 풀이를 외우기보다 자료구조와 알고리듬을 직접 구현해 보세요. POCU의 알고리듬 및 자료구조 강의.</p>
+                                </div>
+                            </div>
+                        </a>
+                    </section></section>
+                
+                <footer class="pt-4 pt-md-5">
+                    <h2 class="h4">관련 글</h2>
+                    <ul class="list-unstyled">
+                        
+                        <li><a href="/ko/2026/10/26/ps5-relapse-jailbreak-console-developer-thoughts.html">PS5 탈옥 소식을 듣고 콘솔 개발자가 든 생각</a></li>
+                        
+                        <li><a href="/ko/2011/12/16/shipping-mindset.html">게임 출시전 개발자가 갖춰야할 마음가짐</a></li>
+                        
+                        <li><a href="/ko/2026/12/21/diary-bits.html">일기를 못 써서 Diary Bits를 만들었다. 그러다 앱이 세 개가 됐다</a></li>
+                        
+                    </ul>
+                </footer>
+                
+                <footer>
+                    
+<script src="https://giscus.app/client.js"
+    data-repo="popekim/blog.popekim.com-comments-ko"
+    data-repo-id="R_kgDOOND35A"
+    data-category="Comments"
+    data-category-id="DIC_kwDOOND35M4CoXGy"
+    data-mapping="pathname"
+    data-strict="1"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="top"
+    data-theme="light"
+    data-lang="ko"
+    crossorigin="anonymous"
+    async>
+</script>
+                </footer>
+            </article>
+        </div>
+    </div>
+</div>
+    </div>
+    
+    <footer class="site-footer position-absolute border-top">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-5 pl-sm-0 pl-lg-6">
+                <div>
+                    <span class="ml-1">Copyright © 2010 - 2027. Pope Kim</span>
+                </div>
+            </div>
+            <div class="col col-md-5 m-0 p-sm-0 text-md-right">
+                <a class="mr-sm-3 mr-0 text-secondary text-nowrap font-weight-bold" href="/en">English</a>
+                <span class="h5 opacity-75"><a href="/ko/feed.xml" class="badge badge-dark"><i class="fas fa-rss"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://www.youtube.com/c/PopeTV/" class="badge badge-dark" target="_blank"><i class="fab fa-youtube"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://x.com/blindrendererkr" class="badge badge-dark" target="_blank"><i class="fab fa-twitter"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://www.linkedin.com/in/popekim/" class="badge badge-dark" target="_blank"><i class="fab fa-linkedin-in"></i></a></span>
+                <span class="h5 opacity-75"><a href="https://www.github.com/popekim/" class="badge badge-dark" target="_blank"><i class="fab fa-github"></i></a></span>
+            </div>
+        </div>
+    </div>
+</footer>
+    
+<script src="/ko/assets/lib/jquery/jquery-3.7.1.slim.min.js"></script>
+<script src="/ko/assets/lib/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/ko/assets/lib/prism/js/prism.min.js"></script>
+<script src="/ko/assets/lib/prism/js/prism-asm6502.min.js"></script>
+<script src="/ko/assets/lib/prism/js/prism-c.min.js"></script>
+<script src="/ko/assets/lib/prism/js/prism-cpp.min.js"></script>
+<script src="/ko/assets/lib/prism/js/prism-csharp.min.js"></script>
+<script src="/ko/assets/lib/prism/js/prism-java.min.js"></script>
+<script src="/ko/assets/js/prism/prism-masm.min.js"></script>
+<script src="/ko/assets/js/saveLangToCookie.js" type="text/javascript"></script>
+
+</body>
+
+</html>
